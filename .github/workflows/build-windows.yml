@@ -23,6 +23,8 @@ jobs:
       - name: Work around a bug in flet pack 1.1.2 on Windows
         shell: pwsh
         run: |
+          $v = ((pip show flet | Select-String '^Version:').ToString() -split ' ')[1].Trim()
+          pip install "flet-cli==$v" "flet-desktop==$v"
           @'
           import importlib.util, pathlib
           spec = importlib.util.find_spec("flet_cli.__pyinstaller.win_utils")
