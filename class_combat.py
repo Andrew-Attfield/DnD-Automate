@@ -151,18 +151,107 @@ def bardic_die(level):
 # Druid
 # ---------------------------------------------------------------------------
 
+_SAVE_WORDS = ("Strength", "Dexterity", "Constitution", "Intelligence",
+               "Wisdom", "Charisma")
+
+
+def _clean_dash(text):
+    return text.replace("\u2212", "-")
+
+
+def beast_actions(name):
+    """Everything a beast form can do, from its stat block.  Each entry:
+    {"part": "Action"/"Bonus Action"/"Reaction", "name", "text", "kind":
+    "attack"/"save"/"other", plus to_hit, dice, dtype, rest (attacks) or
+    save, dc, dice, dtype, half (saves)}."""
+    block = BEASTS.get(name) or {}
+    sections = block.get("sections", {})
+    out = []
+    for section, part in (("Actions", "Action"),
+                          ("Bonus Actions", "Bonus Action"),
+                          ("Reactions", "Reaction")):
+        for line in sections.get(section, []):
+            m = re.match(r"([^.]+?)\. (.*)", line, re.S)
+            if not m:
+                continue
+            title, body = m.group(1), m.group(2)
+            entry = {"part": part, "name": re.sub(r" \([^)]*\)$", "", title),
+                     "title": title, "text": line, "kind": "other"}
+            atk = re.match(r"(Melee or Ranged|Melee|Ranged) Attack Roll: "
+                           r"([+\-\u2212]\d+)(.*?)Hit: (\d+)(?: \(([^)]+)\))? "
+                           r"(\w+) damage\.?(.*)", body, re.S)
+            save = re.match(r"(%s) Saving Throw: DC (\d+)(.*)"
+                            % "|".join(_SAVE_WORDS), body, re.S)
+            if atk:
+                entry.update(kind="attack", melee=atk.group(1),
+                             to_hit=_clean_dash(atk.group(2)),
+                             dice=atk.group(5) or atk.group(4),
+                             dtype=atk.group(6), rest=atk.group(7).strip(),
+                             reach=atk.group(3).strip(" ,"))
+            elif save:
+                rest = save.group(3)
+                dmg = re.search(r"(\d+) \(([^)]+)\) (\w+) damage", rest)
+                entry.update(kind="save", save=save.group(1),
+                             dc=save.group(2),
+                             dice=dmg.group(2) if dmg else None,
+                             dtype=dmg.group(3) if dmg else None,
+                             half="Success: Half damage" in rest,
+                             rest=rest.strip(" ,"))
+            out.append(entry)
+    return out
+
+
 def _beast_attacks(name):
     """[(attack name, text, to_hit, dice, damage type, rest)] for a beast."""
+    return [(e["name"], e["melee"], e["to_hit"], e["dice"], e["dtype"],
+             e["rest"]) for e in beast_actions(name) if e["kind"] == "attack"]
+
+
+def beast_stat_lines(name, ac=None):
+    """The whole stat block as plain lines (for the details panel)."""
     block = BEASTS.get(name) or {}
+    if not block:
+        return []
+    lines = [f"{block.get('size', '')} {block.get('type', '')}".strip(),
+             f"AC {ac or block.get('ac')}    Initiative "
+             f"{block.get('initiative')}    HP {block.get('hp')}",
+             f"Speed {block.get('speed')}"]
+    abil = block.get("abilities", {})
+    if abil:
+        lines.append("    ".join(f"{a} {v['score']} ({v['mod']})"
+                                 for a, v in abil.items()))
+        lines.append("Saving throws: " + "    ".join(
+            f"{a} {v['save']}" for a, v in abil.items()))
+    for label, value in block.get("fields", {}).items():
+        lines.append(f"{label}: {value}")
+    lines.append(f"Challenge Rating: {block.get('cr')}")
+    for section in ("Traits", "Actions", "Bonus Actions", "Reactions"):
+        entries = block.get("sections", {}).get(section, [])
+        if entries:
+            lines.append(section.upper())
+            lines += entries
+    return lines
+
+
+def beast_traits(name):
+    """[(trait name, text)] - the passive parts of a stat block."""
     out = []
-    for line in block.get("sections", {}).get("Actions", []):
-        m = re.match(r"([^.]+?)(?: \([^)]*\))?\. (Melee|Ranged|Melee or "
-                     r"Ranged) Attack Roll: ([+\-−]\d+).*?Hit: \d+ "
-                     r"\(([^)]+)\) (\w+) damage\.?(.*)", line)
-        if m:
-            out.append((m.group(1), m.group(2), m.group(3).replace("−", "-"),
-                        m.group(4), m.group(5), m.group(6).strip()))
+    for line in (BEASTS.get(name) or {}).get("sections", {}).get(
+            "Traits", []):
+        m = re.match(r"([^.]+)\. (.*)", line, re.S)
+        out.append((m.group(1), line) if m else (line, line))
     return out
+
+
+def beast_form_summary(name, temp_hp=None, ac=None):
+    """One-line summary for the Current form box."""
+    block = BEASTS.get(name) or {}
+    if not block:
+        return ""
+    text = f"AC {ac or block.get('ac')}, Speed {block.get('speed')}"
+    if temp_hp:
+        text += f", {temp_hp} temporary HP"
+    return text
 
 
 def _wild_shape_cards(record, sheet, pools, out, skip):
@@ -189,10 +278,7 @@ def _wild_shape_cards(record, sheet, pools, out, skip):
                  "Use the beast's Armor Class, speed and attacks; you keep "
                  "your own mental scores, skills and saving throws. If the "
                  "temporary hit points run out, you stay in the form.")
-        detail = [f"{form}: AC {block.get('ac')}, HP {block.get('hp')}, "
-                  f"Speed {block.get('speed')}."]
-        for section, lines in block.get("sections", {}).items():
-            detail += [f"{section}: {t}" for t in lines]
+        detail = beast_stat_lines(form, ac)
         if moon:
             detail.append("Circle Forms: your AC is 13 + your Wisdom "
                           "modifier if that's better than the beast's, and "
@@ -204,26 +290,57 @@ def _wild_shape_cards(record, sheet, pools, out, skip):
             beast=True,
             adds_effect=_effect(
                 f"Wild Shape: {form}", "buff",
-                notes=[f"You are a {form}: AC {ac}, Speed "
-                       f"{block.get('speed')}. Temp HP {temp}.",
-                       "Use the beast's attacks on the Attacks tab. Spells "
-                       "can't be cast in beast form."],
+                notes=[f"You are {'an' if form[0] in 'AEIOU' else 'a'} "
+                       f"{form}: AC {ac}, Speed "
+                       f"{str(block.get('speed')).rstrip('.')}. "
+                       f"Temp HP {temp}.",
+                       "Use the beast's actions in the combat lists. Spells "
+                       "can't be cast in beast form."]
+                      + [f"Trait: {t}" for _n, t in beast_traits(form)],
                 desc=f"You are in {form} form. You use its Armor Class, "
                      "Speed and attacks, and keep your mind. Leave the form "
                      "early as a Bonus Action."))))
-        for atk, kind, to_hit, dice, dtype, rest in _beast_attacks(form):
-            if moon and level >= 6:     # Improved Circle Forms
-                dtype += " or Radiant"
-            out.append(("Action", _card(
-                f"{form}: {atk}", f"{to_hit} to hit, {dice} {dtype}",
-                f"Roll a d20 and add {to_hit.lstrip('+')} for the "
-                f"{form}'s {atk}.",
-                [f"{kind} attack. {rest}".strip()],
-                _gate("attack"),
-                f"Roll {dice} {dtype} damage. (On a natural 20, roll the "
-                "damage dice twice.)" + (f" {rest}" if rest else ""),
-                group="Weapon attacks", requires_form=f"Wild Shape: {form}",
-                beast=True)))
+        for act in beast_actions(form):
+            who = f"{form}: {act['name']}"
+            gate_form = f"Wild Shape: {form}"
+            if act["kind"] == "attack":
+                dtype = act["dtype"]
+                if moon and level >= 6:     # Improved Circle Forms
+                    dtype += " or Radiant"
+                out.append((act["part"], _card(
+                    who, f"{act['to_hit']} to hit, {act['dice']} {dtype}",
+                    f"Roll a d20 and add {act['to_hit'].lstrip('+')} for "
+                    f"the {form}'s {act['name']}.",
+                    [f"{act['melee']} attack. {act['rest']}".strip(),
+                     act["text"]],
+                    _gate("attack"),
+                    f"Roll {act['dice']} {dtype} damage. (On a natural 20, "
+                    "roll the damage dice twice.)"
+                    + (f" {act['rest']}" if act["rest"] else ""),
+                    group="Weapon attacks", requires_form=gate_form,
+                    beast=True)))
+            elif act["kind"] == "save":
+                has_dmg = bool(act["dice"])
+                out.append((act["part"], _card(
+                    who, f"DC {act['dc']} {act['save'][:3].upper()} save"
+                    + (f", {act['dice']} {act['dtype']}" if has_dmg else ""),
+                    act["text"], [act["text"]],
+                    _gate("save", act["half"]) if has_dmg else None,
+                    (f"Roll {act['dice']} {act['dtype']} damage."
+                     + (" Half damage if it succeeds." if act["half"]
+                        else "")) if has_dmg else None,
+                    group="Reactions" if act["part"] == "Reaction"
+                    else "Class features", requires_form=gate_form,
+                    beast=True, role="Utility")))
+            else:
+                out.append((act["part"], _card(
+                    who, act["text"].split(". ", 1)[-1][:110], act["text"],
+                    [act["text"]],
+                    group=("Reactions" if act["part"] == "Reaction"
+                           else "Weapon attacks"
+                           if act["name"] == "Multiattack"
+                           else "Class features"),
+                    requires_form=gate_form, beast=True, role="Utility")))
     if moon and level >= 10 and _pool(pools, "Moonlight Step"):
         skip.add("Circle of the Moon: Moonlight Step")
         mp = _pool(pools, "Moonlight Step")

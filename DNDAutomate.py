@@ -846,7 +846,26 @@ def main(page: ft.Page):
         mx = sheet["hp"]
         cur = min(int(rec.get("hp_current", mx)), mx)
         temp = int(rec.get("hp_temp", 0))
+        form = rec.get("form")
+        form_row = []
+        if form and not form.get("pending"):
+            lines = form_effect_lines(rec, form)
+            form_row = [ft.Container(
+                content=ft.Column([
+                    ft.Text("CURRENT FORM", size=11,
+                            weight=ft.FontWeight.BOLD),
+                    ft.Text(("🐾 " if form["name"].startswith("Wild Shape:")
+                             else "") + form["name"], size=20,
+                            weight=ft.FontWeight.BOLD),
+                    *[ft.Text(line, size=13, width=FIELD_W - 40)
+                      for line in lines
+                      if form["name"].startswith("Wild Shape:")]],
+                    spacing=4),
+                padding=12, border_radius=10, width=FIELD_W,
+                bgcolor=tint(BEAST_BROWN) if form["name"].startswith(
+                    "Wild Shape:") else "#2B2B2B")]
         return [
+            *form_row,
             PrimaryButton("Edit stats and bonuses", width=260, height=40,
                           on_click=lambda e: show(stats_screen)),
             ft.Row([
@@ -1752,6 +1771,14 @@ def main(page: ft.Page):
         rebuild_options()
         show(back or combat_screen)
 
+    def form_effect_lines(rec, form):
+        """The notes of the active effect that goes with a form (a beast's
+        AC, speed and passive traits)."""
+        for eff in rec.get("effects", []):
+            if eff.get("name") == form.get("name"):
+                return list(eff.get("entry", {}).get("notes", []))
+        return []
+
     def form_box(back=None):
         """'Current form' card, only for characters who can change form."""
         state = nav["combat"]
@@ -1767,6 +1794,10 @@ def main(page: ft.Page):
                 ft.Text(name, size=20, weight=ft.FontWeight.BOLD)]
         if note:
             rows.append(ft.Text(note, size=13, italic=True, width=300))
+        if form and not form.get("pending") and form["name"].startswith(
+                "Wild Shape:"):
+            rows += [ft.Text(line, size=13, width=300)
+                     for line in form_effect_lines(rec, form)]
         if form:
             rows.append(ft.TextButton("Revert to default form",
                                       on_click=lambda e: revert_form(back)))
