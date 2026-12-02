@@ -20,6 +20,21 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt pyinstaller
 
+      - name: Work around a bug in flet pack 1.1.2 on Windows
+        shell: pwsh
+        run: |
+          @'
+          import importlib.util, pathlib
+          spec = importlib.util.find_spec("flet_cli.__pyinstaller.win_utils")
+          path = pathlib.Path(spec.origin)
+          text = path.read_text(encoding="utf-8")
+          fixed = text.replace('open(exe_path, "ab", encoding="utf-8")', 'open(exe_path, "ab")')
+          print("patched:", fixed != text)
+          path.write_text(fixed, encoding="utf-8")
+          i = fixed.find("def update_flet_view_version_info")
+          print(fixed[i:i + 2500])
+          '@ | python -
+
       - name: Build the .exe
         shell: pwsh
         run: |
