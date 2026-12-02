@@ -1,0 +1,306 @@
+{
+ "Acolyte": {
+  "abilities": [
+   "INT",
+   "WIS",
+   "CHA"
+  ],
+  "feat": "Magic Initiate",
+  "feat_list": "Cleric",
+  "skills": [
+   "Insight",
+   "Religion"
+  ],
+  "tool": "Calligrapher's Supplies",
+  "tool_choice": null,
+  "equipment": "Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe",
+  "gold": 8,
+  "gold_instead": 50,
+  "description": "You devoted yourself to service in a temple, either nestled in a town or secluded in a sacred grove. There you performed rites in honor of a god or pantheon. You served under a priest and studied religion. Thanks to your priest’s instruction and your own devotion, you also learned how to channel a modicum of divine power in service to your place of worship and the people who prayed there."
+ },
+ "Artisan": {
+  "abilities": [
+   "STR",
+   "DEX",
+   "INT"
+  ],
+  "feat": "Crafter",
+  "feat_list": null,
+  "skills": [
+   "Investigation",
+   "Persuasion"
+  ],
+  "tool": null,
+  "tool_choice": "Artisan's Tools",
+  "equipment": "Artisan's Tools (same as above), 2 Pouches, Traveler's Clothes",
+  "gold": 32,
+  "gold_instead": 50,
+  "description": "You began mopping floors and scrubbing counters in an artisan’s workshop for a few coppers per day as soon as you were strong enough to carry a bucket. When you were old enough to apprentice, you learned to create basic crafts of your own, as well as how to sweet-talk the occasional demanding customer. Your trade has also given you a keen eye for detail."
+ },
+ "Charlatan": {
+  "abilities": [
+   "DEX",
+   "CON",
+   "CHA"
+  ],
+  "feat": "Skilled",
+  "feat_list": null,
+  "skills": [
+   "Deception",
+   "Sleight of Hand"
+  ],
+  "tool": "Forgery Kit",
+  "tool_choice": null,
+  "equipment": "Forgery Kit, Costume, Fine Clothes",
+  "gold": 15,
+  "gold_instead": 50,
+  "description": "Once you were old enough to order an ale, you soon had a favorite stool in every tavern within ten miles of where you were born. As you traveled the circuit from public house to watering hole, you learned to prey on unfortunates who were in the market for a comforting lie or two—perhaps a sham potion or forged ancestry records."
+ },
+ "Criminal": {
+  "abilities": [
+   "DEX",
+   "CON",
+   "INT"
+  ],
+  "feat": "Alert",
+  "feat_list": null,
+  "skills": [
+   "Sleight of Hand",
+   "Stealth"
+  ],
+  "tool": "Thieves' Tools",
+  "tool_choice": null,
+  "equipment": "2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes",
+  "gold": 16,
+  "gold_instead": 50,
+  "description": "You eked out a living in dark alleyways, cutting purses or burgling shops. Perhaps you were part of a small gang of like-minded wrongdoers who looked out for each other. Or maybe you were a lone wolf, fending for yourself against the local thieves’ guild and more fearsome lawbreakers."
+ },
+ "Entertainer": {
+  "abilities": [
+   "STR",
+   "DEX",
+   "CHA"
+  ],
+  "feat": "Musician",
+  "feat_list": null,
+  "skills": [
+   "Acrobatics",
+   "Performance"
+  ],
+  "tool": null,
+  "tool_choice": "Musical Instrument",
+  "equipment": "Musical Instrument (same as above), 2 Costumes, Mirror, Perfume, Traveler's Clothes",
+  "gold": 11,
+  "gold_instead": 50,
+  "description": "You spent much of your youth following roving fairs and carnivals, performing odd jobs for musicians and acrobats in exchange for lessons. You may have learned how to walk a tightrope, how to play a lute in a distinct style, or how to recite poetry with impeccable diction. To this day, you thrive on applause and long for the stage."
+ },
+ "Farmer": {
+  "abilities": [
+   "STR",
+   "CON",
+   "WIS"
+  ],
+  "feat": "Tough",
+  "feat_list": null,
+  "skills": [
+   "Animal Handling",
+   "Nature"
+  ],
+  "tool": "Carpenter's Tools",
+  "tool_choice": null,
+  "equipment": "Sickle, Carpenter's Tools, Healer's Kit, Iron Pot, Shovel, Traveler's Clothes",
+  "gold": 30,
+  "gold_instead": 50,
+  "description": "You grew up close to the land. Years tending animals and cultivating the earth rewarded you with patience and good health. You have a keen appreciation for nature’s bounty alongside a healthy respect for nature’s wrath."
+ },
+ "Guard": {
+  "abilities": [
+   "STR",
+   "INT",
+   "WIS"
+  ],
+  "feat": "Alert",
+  "feat_list": null,
+  "skills": [
+   "Athletics",
+   "Perception"
+  ],
+  "tool": null,
+  "tool_choice": "Gaming Set",
+  "equipment": "Spear, Light Crossbow, 20 Bolts, Gaming Set (same as above), Hooded Lantern, Manacles, Quiver, Traveler's Clothes",
+  "gold": 12,
+  "gold_instead": 50,
+  "description": "Your feet ache when you remember the countless hours you spent at your post in the tower. You were trained to keep one eye looking outside the wall, watching for marauders sweeping from the nearby forest, and your other eye looking inside the wall, searching for cutpurses and troublemakers."
+ },
+ "Guide": {
+  "abilities": [
+   "DEX",
+   "CON",
+   "WIS"
+  ],
+  "feat": "Magic Initiate",
+  "feat_list": "Druid",
+  "skills": [
+   "Stealth",
+   "Survival"
+  ],
+  "tool": "Cartographer's Tools",
+  "tool_choice": null,
+  "equipment": "Shortbow, 20 Arrows, Cartographer's Tools, Bedroll, Quiver, Tent, Traveler's Clothes",
+  "gold": 3,
+  "gold_instead": 50,
+  "description": "You came of age outdoors, far from settled lands. Your home was anywhere you chose to spread your bedroll. There are wonders in the wilderness—strange monsters, pristine forests and streams, overgrown ruins of great halls once trod by giants—and you learned to fend for yourself as you explored them. From time to time, you guided friendly nature priests who instructed you in the fundamentals of channeling the magic of the wild."
+ },
+ "Hermit": {
+  "abilities": [
+   "CON",
+   "WIS",
+   "CHA"
+  ],
+  "feat": "Healer",
+  "feat_list": null,
+  "skills": [
+   "Medicine",
+   "Religion"
+  ],
+  "tool": "Herbalism Kit",
+  "tool_choice": null,
+  "equipment": "Quarterstaff, Herbalism Kit, Bedroll, Book (philosophy), Lamp, Oil (3 flasks), Traveler's Clothes",
+  "gold": 16,
+  "gold_instead": 50,
+  "description": "You spent your early years secluded in a hut or monastery located well beyond the outskirts of the nearest settlement. In those days, your only companions were the creatures of the forest and those who would occasionally visit to bring news of the outside world and supplies. The solitude allowed you to spend many hours pondering the mysteries of creation."
+ },
+ "Merchant": {
+  "abilities": [
+   "CON",
+   "INT",
+   "CHA"
+  ],
+  "feat": "Lucky",
+  "feat_list": null,
+  "skills": [
+   "Animal Handling",
+   "Persuasion"
+  ],
+  "tool": "Navigator's Tools",
+  "tool_choice": null,
+  "equipment": "Navigator's Tools, 2 Pouches, Traveler's Clothes",
+  "gold": 22,
+  "gold_instead": 50,
+  "description": "You were apprenticed to a trader, caravan master, or shopkeeper, learning the fundamentals of commerce. You traveled broadly, and you earned a living by buying and selling the raw materials artisans need to practice their craft or finished works from such crafters. You might have transported goods from one place to another (by ship, wagon, or caravan) or bought them from traveling traders and sold them in your own shop."
+ },
+ "Noble": {
+  "abilities": [
+   "STR",
+   "INT",
+   "CHA"
+  ],
+  "feat": "Skilled",
+  "feat_list": null,
+  "skills": [
+   "History",
+   "Persuasion"
+  ],
+  "tool": null,
+  "tool_choice": "Gaming Set",
+  "equipment": "Gaming Set (same as above), Fine Clothes, Perfume",
+  "gold": 29,
+  "gold_instead": 50,
+  "description": "You were raised in a castle, surrounded by wealth, power, and privilege. Your family of minor aristocrats ensured that you received a first-class education, some of which you appreciated and some of which you resented. Your time in the castle, especially the many hours you spent observing your family at court, also taught you a great deal about leadership."
+ },
+ "Sage": {
+  "abilities": [
+   "CON",
+   "INT",
+   "WIS"
+  ],
+  "feat": "Magic Initiate",
+  "feat_list": "Wizard",
+  "skills": [
+   "Arcana",
+   "History"
+  ],
+  "tool": "Calligrapher's Supplies",
+  "tool_choice": null,
+  "equipment": "Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe",
+  "gold": 8,
+  "gold_instead": 50,
+  "description": "You spent your formative years traveling between manors and monasteries, performing various odd jobs and services in exchange for access to their libraries. You whiled away many a long evening studying books and scrolls, learning the lore of the multiverse—even the rudiments of magic—and your mind yearns for more."
+ },
+ "Sailor": {
+  "abilities": [
+   "STR",
+   "DEX",
+   "WIS"
+  ],
+  "feat": "Tavern Brawler",
+  "feat_list": null,
+  "skills": [
+   "Acrobatics",
+   "Perception"
+  ],
+  "tool": "Navigator's Tools",
+  "tool_choice": null,
+  "equipment": "Dagger, Navigator's Tools, Rope, Traveler's Clothes",
+  "gold": 20,
+  "gold_instead": 50,
+  "description": "You lived as a seafarer, wind at your back and decks swaying beneath your feet. You’ve perched on barstools in more ports of call than you can remember, faced mighty storms, and swapped stories with folk who live beneath the waves."
+ },
+ "Scribe": {
+  "abilities": [
+   "DEX",
+   "INT",
+   "WIS"
+  ],
+  "feat": "Skilled",
+  "feat_list": null,
+  "skills": [
+   "Investigation",
+   "Perception"
+  ],
+  "tool": "Calligrapher's Supplies",
+  "tool_choice": null,
+  "equipment": "Calligrapher's Supplies, Fine Clothes, Lamp, Oil (3 flasks), Parchment (12 sheets)",
+  "gold": 23,
+  "gold_instead": 50,
+  "description": "You spent formative years in a scriptorium, a monastery dedicated to the preservation of knowledge, or a government agency, where you learned to write with a clear hand and produce finely written texts. Perhaps you scribed government documents or copied tomes of literature. You might have some skill as a writer of poetry, narrative, or scholarly research. Above all, you have a careful attention to detail, helping you avoid introducing mistakes to the documents you copy and create."
+ },
+ "Soldier": {
+  "abilities": [
+   "STR",
+   "DEX",
+   "CON"
+  ],
+  "feat": "Savage Attacker",
+  "feat_list": null,
+  "skills": [
+   "Athletics",
+   "Intimidation"
+  ],
+  "tool": null,
+  "tool_choice": "Gaming Set",
+  "equipment": "Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler's Clothes",
+  "gold": 14,
+  "gold_instead": 50,
+  "description": "You began training for war as soon as you reached adulthood and carry precious few memories of life before you took up arms. Battle is in your blood. Sometimes you catch yourself reflexively performing the basic fighting exercises you learned first. Eventually, you put that training to use on the battlefield, protecting the realm by waging war."
+ },
+ "Wayfarer": {
+  "abilities": [
+   "DEX",
+   "WIS",
+   "CHA"
+  ],
+  "feat": "Lucky",
+  "feat_list": null,
+  "skills": [
+   "Insight",
+   "Stealth"
+  ],
+  "tool": "Thieves' Tools",
+  "tool_choice": null,
+  "equipment": "2 Daggers, Thieves' Tools, Gaming Set (any), Bedroll, 2 Pouches, Traveler's Clothes",
+  "gold": 16,
+  "gold_instead": 50,
+  "description": "You grew up on the streets surrounded by similarly ill-fated castoffs, a few of them friends and a few of them rivals. You slept where you could and did odd jobs for food. At times, when the hunger became unbearable, you resorted to theft. Still, you never lost your pride and never abandoned hope. Fate is not yet finished with you."
+ }
+}

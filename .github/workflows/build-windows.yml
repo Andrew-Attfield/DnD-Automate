@@ -1,0 +1,47 @@
+name: Build Windows app
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requirements
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Build the .exe
+        shell: pwsh
+        run: |
+          $data = @()
+          foreach ($f in Get-ChildItem *.json) { $data += "--add-data"; $data += "$($f.Name);." }
+          flet pack DNDAutomate.py --name "DnD Beginner Helper" --yes @data
+
+      - name: Check the data files are inside
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "dist/DnD Beginner Helper.exe")) { throw "The .exe was not built" }
+          Get-ChildItem dist | Format-Table Name, Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DnD-Beginner-Helper-windows
+          path: dist/DnD Beginner Helper.exe
+
+      - name: Publish a release
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Latest build
+          files: dist/DnD Beginner Helper.exe

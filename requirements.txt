@@ -1,0 +1,5 @@
+# Put the exact Flet version you run the app with on your computer here
+# (run `pip show flet` to see it), for example:  flet==0.28.3
+# The app was written against that version, so the .exe is built with it too.
+flet==1.1.2
+pypdf

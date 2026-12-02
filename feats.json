@@ -1,0 +1,3349 @@
+
+{
+  "Alert": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Initiative Proficiency",
+        "text": [
+          "When you roll Initiative, you can add your Proficiency Bonus to the roll."
+        ]
+      },
+      {
+        "name": "Initiative Swap",
+        "text": [
+          "Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can’t make this swap if you or the ally has the Incapacitated condition."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Crafter": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Tool Proficiency",
+        "text": [
+          "You gain proficiency with three different Artisan’s Tools of your choice from the Fast Crafting table."
+        ]
+      },
+      {
+        "name": "Discount",
+        "text": [
+          "Whenever you buy a nonmagical item, you receive a 20 percent discount on it."
+        ]
+      },
+      {
+        "name": "Fast Crafting",
+        "text": [
+          "When you finish a Long Rest, you can craft one piece of gear from the Fast Crafting table, provided you have the Artisan’s Tools associated with that item and have proficiency with those tools. The item lasts until you finish another Long Rest, at which point the item falls apart."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [
+      {
+        "title": "Fast Crafting",
+        "columns": [
+          "Artisan’s Tools",
+          "Crafted Gear"
+        ],
+        "rows": [
+          [
+            "Carpenter’s Tools",
+            "Ladder, Torch"
+          ],
+          [
+            "Leatherworker’s Tools",
+            "Crossbow Bolt Case, Map or Scroll Case, Pouch"
+          ],
+          [
+            "Mason’s Tools",
+            "Block and Tackle"
+          ],
+          [
+            "Potter’s Tools",
+            "Jug, Lamp"
+          ],
+          [
+            "Smith’s Tools",
+            "Ball Bearings, Bucket, Caltrops, Grappling Hook, Iron Pot"
+          ],
+          [
+            "Tinker’s Tools",
+            "Bell, Shovel, Tinderbox"
+          ],
+          [
+            "Weaver’s Tools",
+            "Basket, Rope, Net, Tent"
+          ],
+          [
+            "Woodcarver’s Tools",
+            "Club, Greatclub, Quarterstaff"
+          ]
+        ]
+      }
+    ],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "tools",
+        "title": "Tool Proficiency",
+        "subtitle": "Choose three different Artisan's Tools from the Fast Crafting table. Each one lets you craft the gear listed beside it.",
+        "type": "multi",
+        "options": [
+          "Carpenter’s Tools",
+          "Leatherworker’s Tools",
+          "Mason’s Tools",
+          "Potter’s Tools",
+          "Smith’s Tools",
+          "Tinker’s Tools",
+          "Weaver’s Tools",
+          "Woodcarver’s Tools"
+        ],
+        "count": 3
+      }
+    ],
+    "grants": {}
+  },
+  "Healer": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Battle Medic",
+        "text": [
+          "If you have a Healer’s Kit, you can expend one use of it and tend to a creature within 5 feet of yourself as a Utilize action. That creature can expend one of its Hit Point Dice, and you then roll that die. The creature regains a number of Hit Points equal to the roll plus your Proficiency Bonus."
+        ]
+      },
+      {
+        "name": "Healing Rerolls",
+        "text": [
+          "Whenever you roll a die to determine the number of Hit Points you restore with a spell or with this feat’s Battle Medic benefit, you can reroll the die if it rolls a 1, and you must use the new roll."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Lucky": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Luck Points",
+        "text": [
+          "You have a number of Luck Points equal to your Proficiency Bonus and can spend the points on the benefits below. You regain your expended Luck Points when you finish a Long Rest."
+        ]
+      },
+      {
+        "name": "Advantage",
+        "text": [
+          "When you roll a d20 for a D20 Test, you can spend 1 Luck Point to give yourself Advantage on the roll."
+        ]
+      },
+      {
+        "name": "Disadvantage",
+        "text": [
+          "When a creature rolls a d20 for an attack roll against you, you can spend 1 Luck Point to impose Disadvantage on that roll."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Magic Initiate": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Two Cantrips",
+        "text": [
+          "You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you select this feat).",
+          "Level 1 Spell. Choose a level 1 spell from the same list you selected for this feat’s cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have."
+        ]
+      },
+      {
+        "name": "Spell Change",
+        "text": [
+          "Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list."
+        ]
+      }
+    ],
+    "repeatable": "You can take this feat more than once, but you must choose a different spell list each time.",
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": true,
+    "choices": [
+      {
+        "key": "list",
+        "title": "Spell List",
+        "subtitle": "Pick the spell list for this feat's spells.",
+        "type": "dropdown",
+        "label": "Spell list",
+        "options": [
+          "Cleric",
+          "Druid",
+          "Wizard"
+        ]
+      },
+      {
+        "key": "ability",
+        "title": "Spellcasting Ability",
+        "subtitle": "Intelligence, Wisdom or Charisma is the ability for this feat's spells.",
+        "type": "dropdown",
+        "label": "Spellcasting ability",
+        "options": [
+          "Intelligence",
+          "Wisdom",
+          "Charisma"
+        ]
+      },
+      {
+        "key": "cantrips",
+        "title": "Two Cantrips",
+        "subtitle": "Choose two cantrips from the spell list you picked.",
+        "type": "spells",
+        "level": 0,
+        "count": 2,
+        "list_from": "list",
+        "depends_on": "list"
+      },
+      {
+        "key": "spell",
+        "title": "Level 1 Spell",
+        "subtitle": "Choose a level 1 spell from the same list. You always have it prepared and can cast it once per Long Rest without a spell slot.",
+        "type": "spells",
+        "level": 1,
+        "count": 1,
+        "list_from": "list",
+        "depends_on": "list"
+      }
+    ],
+    "grants": {}
+  },
+  "Musician": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Instrument Training",
+        "text": [
+          "You gain proficiency with three Musical Instruments of your choice."
+        ]
+      },
+      {
+        "name": "Encouraging Song",
+        "text": [
+          "As you finish a Short or Long Rest, you can play a song on a Musical Instrument with which you have proficiency and give Heroic Inspiration to allies who hear the song. The number of allies you can affect in this way equals your Proficiency Bonus."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "instruments",
+        "title": "Instrument Training",
+        "subtitle": "Choose three Musical Instruments you gain proficiency with.",
+        "type": "multi",
+        "options": [
+          "Bagpipes",
+          "Drum",
+          "Dulcimer",
+          "Flute",
+          "Horn",
+          "Lute",
+          "Lyre",
+          "Pan Flute",
+          "Shawm",
+          "Viol"
+        ],
+        "count": 3
+      }
+    ],
+    "grants": {}
+  },
+  "Savage Attacker": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You’ve trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon’s damage dice twice and use either roll against the target."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Skilled": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain proficiency in any combination of three skills or tools of your choice."
+    ],
+    "benefits": [],
+    "repeatable": "You can take this feat more than once.",
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": true,
+    "choices": [
+      {
+        "key": "proficiencies",
+        "title": "Three Proficiencies",
+        "subtitle": "Choose any combination of three skills or tools. Tick skills below and/or type tools in the box (one per line). The total must be three.",
+        "type": "skills_or_tools",
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ],
+        "count": 3
+      }
+    ],
+    "grants": {}
+  },
+  "Tavern Brawler": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Enhanced Unarmed Strike",
+        "text": [
+          "When you hit with your Unarmed Strike and deal damage, you can deal Bludgeoning damage equal to 1d4 plus your Strength modifier instead of the normal damage of an Unarmed Strike."
+        ]
+      },
+      {
+        "name": "Damage Rerolls",
+        "text": [
+          "Whenever you roll a damage die for your Unarmed Strike, you can reroll the die if it rolls a 1, and you must use the new roll."
+        ]
+      },
+      {
+        "name": "Improvised Weaponry",
+        "text": [
+          "You have proficiency with improvised weapons."
+        ]
+      },
+      {
+        "name": "Push",
+        "text": [
+          "When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can deal damage to the target and also push it 5 feet away from you. You can use this benefit only once per turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Tough": {
+    "category": "Origin",
+    "prerequisite": null,
+    "description": [
+      "Your Hit Point maximum increases by an amount equal to twice your character level when you gain this feat. Whenever you gain a character level thereafter, your Hit Point maximum increases by an additional 2 Hit Points."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Ability Score Improvement": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can’t increase an ability score above 20."
+    ],
+    "benefits": [],
+    "repeatable": "You can take this feat more than once.",
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": true,
+    "choices": [],
+    "grants": {}
+  },
+  "Actor": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Charisma 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "CHA"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Impersonation",
+        "text": [
+          "While you’re disguised as a real or fictional person, you have Advantage on Charisma (Deception or Performance) checks to convince others that you are that person."
+        ]
+      },
+      {
+        "name": "Mimicry",
+        "text": [
+          "You can mimic the sounds of other creatures, including speech. A creature that hears the mimicry must succeed on a Wisdom (Insight) check to determine the effect is faked (DC 8 plus your Charisma modifier and Proficiency Bonus)."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Athlete": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength or Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR",
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Climb Speed",
+        "text": [
+          "You gain a Climb Speed equal to your Speed."
+        ]
+      },
+      {
+        "name": "Hop Up",
+        "text": [
+          "When you have the Prone condition, you can right yourself with only 5 feet of movement."
+        ]
+      },
+      {
+        "name": "Jumping",
+        "text": [
+          "You can make a running Long or High Jump after moving only 5 feet."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Charger": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength or Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR",
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Improved Dash",
+        "text": [
+          "When you take the Dash action, your Speed increases by 10 feet for that action."
+        ]
+      },
+      {
+        "name": "Charge Attack",
+        "text": [
+          "If you move at least 10 feet in a straight line toward a target immediately before hitting it with a melee attack roll as part of the Attack action, choose one of the following effects: gain a 1d8 bonus to the attack’s damage roll, or push the target up to 10 feet away if it is no more than one size larger than you. You can use this benefit only once on each of your turns."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Chef": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Constitution or Wisdom score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Cook’s Utensils",
+        "text": [
+          "You gain proficiency with Cook’s Utensils if you don’t already have it."
+        ]
+      },
+      {
+        "name": "Replenishing Meal",
+        "text": [
+          "As part of a Short Rest, you can cook special food if you have ingredients and Cook’s Utensils on hand. You can prepare enough of this food for a number of creatures equal to 4 plus your Proficiency Bonus. At the end of the Short Rest, any creature who eats the food and spends one or more Hit Dice to regain Hit Points regains an extra 1d8 Hit Points."
+        ]
+      },
+      {
+        "name": "Bolstering Treats",
+        "text": [
+          "With 1 hour of work or when you finish a Long Rest, you can cook a number of treats equal to your Proficiency Bonus if you have ingredients and Cook’s Utensils on hand. These special treats last 8 hours after being made. A creature can use a Bonus Action to eat one of those treats to gain a number of Temporary Hit Points equal to your Proficiency Bonus."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "CON",
+        "WIS"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Constitution or Wisdom score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Crossbow Expert": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Ignore Loading",
+        "text": [
+          "You ignore the Loading property of the Hand Crossbow, Heavy Crossbow, and Light Crossbow (all called crossbows elsewhere in this feat). If you’re holding one of them, you can load a piece of ammunition into it even if you lack a free hand."
+        ]
+      },
+      {
+        "name": "Firing in Melee",
+        "text": [
+          "Being within 5 feet of an enemy doesn’t impose Disadvantage on your attack rolls with crossbows."
+        ]
+      },
+      {
+        "name": "Dual Wielding",
+        "text": [
+          "When you make the extra attack of the Light property, you can add your ability modifier to the damage of the extra attack if that attack is with a crossbow that has the Light property and you aren’t already adding that modifier to the damage."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Crusher": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Constitution score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Push",
+        "text": [
+          "Once per turn, when you hit a creature with an attack that deals Bludgeoning damage, you can move it 5 feet to an unoccupied space if the target is no more than one size larger than you."
+        ]
+      },
+      {
+        "name": "Enhanced Critical",
+        "text": [
+          "When you score a Critical Hit that deals Bludgeoning damage to a creature, attack rolls against that creature have Advantage until the start of your next turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "CON"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Constitution score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Defensive Duelist": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Parry",
+        "text": [
+          "If you’re holding a Finesse weapon and another creature hits you with a melee attack, you can take a Reaction to add your Proficiency Bonus to your Armor Class, potentially causing the attack to miss you. You gain this bonus to your AC against melee attacks until the start of your next turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Dual Wielder": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength or Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR",
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Enhanced Dual Wielding",
+        "text": [
+          "When you take the Attack action on your turn and attack with a weapon that has the Light property, you can make one extra attack as a Bonus Action later on the same turn with a different weapon, which must be a Melee weapon that lacks the Two-Handed property. You don’t add your ability modifier to the extra attack’s damage unless that modifier is negative."
+        ]
+      },
+      {
+        "name": "Quick Draw",
+        "text": [
+          "You can draw or stow two weapons that lack the Two-Handed property when you would normally be able to draw or stow only one."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Durable": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Constitution score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Defy Death",
+        "text": [
+          "You have Advantage on Death Saving Throws."
+        ]
+      },
+      {
+        "name": "Speedy Recovery",
+        "text": [
+          "As a Bonus Action, you can expend one of your Hit Point Dice, roll the die, and regain a number of Hit Points equal to the roll."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "CON"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Constitution score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Elemental Adept": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Spellcasting or Pact Magic Feature",
+      "level": 4,
+      "requires": [
+        "Spellcasting or Pact Magic Feature"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Energy Mastery",
+        "text": [
+          "Choose one of the following damage types: Acid, Cold, Fire, Lightning, or Thunder. Spells you cast ignore Resistance to damage of the chosen type. In addition, when you roll damage for a spell you cast that deals damage of that type, you can treat any 1 on a damage die as a 2."
+        ]
+      }
+    ],
+    "repeatable": "You can take this feat more than once, but you must choose a different damage type each time for Energy Mastery.",
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": true,
+    "choices": [
+      {
+        "key": "damage_type",
+        "title": "Energy Mastery",
+        "subtitle": "Spells you cast ignore Resistance to this damage type, and 1s on its damage dice count as 2s. If you take this feat again it must be a different type.",
+        "type": "dropdown",
+        "label": "Damage type",
+        "options": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Thunder"
+        ]
+      }
+    ],
+    "grants": {}
+  },
+  "Fey Touched": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "Your exposure to the Feywild’s magic grants you the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Fey Magic",
+        "text": [
+          "Choose one level 1 spell from the Divination or Enchantment school of magic. You always have that spell and the Misty Step spell prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can’t cast that spell in this way again until you finish a Long Rest. You can also cast these spells using spell slots you have of the appropriate level. The spells’ spellcasting ability is the ability increased by this feat."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "spell",
+        "title": "Fey Magic",
+        "subtitle": "Choose one level 1 spell from the Divination or Enchantment school. You always have it and Misty Step prepared, and can cast each once per Long Rest without a spell slot.",
+        "type": "spells",
+        "level": 1,
+        "count": 1,
+        "schools": [
+          "Divination",
+          "Enchantment"
+        ]
+      }
+    ],
+    "grants": {
+      "spells": [
+        "Misty Step"
+      ]
+    }
+  },
+  "Grappler": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength or Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR",
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Punch and Grab",
+        "text": [
+          "When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn."
+        ]
+      },
+      {
+        "name": "Attack Advantage",
+        "text": [
+          "You have Advantage on attack rolls against a creature Grappled by you."
+        ]
+      },
+      {
+        "name": "Fast Wrestler",
+        "text": [
+          "You don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Great Weapon Master": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Heavy Weapon Mastery",
+        "text": [
+          "When you hit a creature with a weapon that has the Heavy property as part of the Attack action on your turn, you can cause the weapon to deal extra damage to the target. The extra damage equals your Proficiency Bonus."
+        ]
+      },
+      {
+        "name": "Hew",
+        "text": [
+          "Immediately after you score a Critical Hit with a Melee weapon or reduce a creature to 0 Hit Points with one, you can make one attack with the same weapon as a Bonus Action."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Heavily Armored": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Medium Armor Training",
+      "level": 4,
+      "requires": [
+        "Medium Armor Training"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Constitution or Strength score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Armor Training",
+        "text": [
+          "You gain training with Heavy armor."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "CON",
+        "STR"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Constitution or Strength score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {
+      "training": [
+        "Heavy Armor Training"
+      ]
+    }
+  },
+  "Heavy Armor Master": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Heavy Armor Training",
+      "level": 4,
+      "requires": [
+        "Heavy Armor Training"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Constitution or Strength score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Damage Reduction",
+        "text": [
+          "When you’re hit by an attack while you’re wearing Heavy armor, any Bludgeoning, Piercing, and Slashing damage dealt to you by that attack is reduced by an amount equal to your Proficiency Bonus."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "CON",
+        "STR"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Constitution or Strength score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Inspiring Leader": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Wisdom or Charisma 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "WIS",
+          "CHA"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Wisdom or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Bolstering Performance",
+        "text": [
+          "When you finish a Short or Long Rest, you can give an inspiring performance: a speech, song, or dance. When you do so, choose up to six allies (which can include yourself) within 30 feet of yourself who witness the performance. The chosen creatures each gain Temporary Hit Points equal to your character level plus the modifier of the ability you increased with this feat."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Wisdom or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Keen Mind": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Intelligence 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "INT"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Lore Knowledge",
+        "text": [
+          "Choose one of the following skills: Arcana, History, Investigation, Nature, or Religion. If you lack proficiency in the chosen skill, you gain proficiency in it, and if you already have proficiency in it, you gain Expertise in it."
+        ]
+      },
+      {
+        "name": "Quick Study",
+        "text": [
+          "You can take the Study action as a Bonus Action."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "skill",
+        "title": "Lore Knowledge",
+        "subtitle": "If you lack proficiency in the skill you choose you gain it; if you already have it you gain Expertise.",
+        "type": "dropdown",
+        "label": "Skill",
+        "options": [
+          "Arcana",
+          "History",
+          "Investigation",
+          "Nature",
+          "Religion"
+        ]
+      }
+    ],
+    "grants": {}
+  },
+  "Lightly Armored": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Armor Training",
+        "text": [
+          "You gain training with Light armor and Shields."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {
+      "training": [
+        "Light Armor Training",
+        "Shield Training"
+      ]
+    }
+  },
+  "Mage Slayer": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Concentration Breaker",
+        "text": [
+          "When you damage a creature that is concentrating, it has Disadvantage on the saving throw it makes to maintain Concentration."
+        ]
+      },
+      {
+        "name": "Guarded Mind",
+        "text": [
+          "If you fail an Intelligence, a Wisdom, or a Charisma saving throw, you can cause yourself to succeed instead. Once you use this benefit, you can’t use it again until you finish a Short or Long Rest."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Martial Weapon Training": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Weapon Proficiency",
+        "text": [
+          "You gain proficiency with Martial weapons."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Medium Armor Master": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Medium Armor Training",
+      "level": 4,
+      "requires": [
+        "Medium Armor Training"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Dexterous Wearer",
+        "text": [
+          "While you’re wearing Medium armor, you can add 3, rather than 2, to your AC if you have a Dexterity score of 16 or higher."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Moderately Armored": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Light Armor Training",
+      "level": 4,
+      "requires": [
+        "Light Armor Training"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Armor Training",
+        "text": [
+          "You gain training with Medium armor."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {
+      "training": [
+        "Medium Armor Training"
+      ]
+    }
+  },
+  "Mounted Combatant": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength, Dexterity, or Wisdom score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Mounted Strike",
+        "text": [
+          "While mounted, you have Advantage on attack rolls against any unmounted creature within 5 feet of your mount that is at least one size smaller than the mount."
+        ]
+      },
+      {
+        "name": "Leap Aside",
+        "text": [
+          "If your mount is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw and only half damage if it fails. For your mount to gain this benefit, you must be riding it, and neither of you can have the Incapacitated condition."
+        ]
+      },
+      {
+        "name": "Veer",
+        "text": [
+          "While mounted, you can force an attack that hits your mount to hit you instead if you don’t have the Incapacitated condition."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "WIS"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength, Dexterity, or Wisdom score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Observant": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Intelligence or Wisdom 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "INT",
+          "WIS"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence or Wisdom score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Keen Observer",
+        "text": [
+          "Choose one of the following skills: Insight, Investigation, or Perception. If you lack proficiency with the chosen skill, you gain proficiency in it, and if you already have proficiency in it, you gain Expertise in it."
+        ]
+      },
+      {
+        "name": "Quick Search",
+        "text": [
+          "You can take the Search action as a Bonus Action."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence or Wisdom score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "skill",
+        "title": "Keen Observer",
+        "subtitle": "If you lack proficiency in the skill you choose you gain it; if you already have it you gain Expertise.",
+        "type": "dropdown",
+        "label": "Skill",
+        "options": [
+          "Insight",
+          "Investigation",
+          "Perception"
+        ]
+      }
+    ],
+    "grants": {}
+  },
+  "Piercer": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Puncture",
+        "text": [
+          "Once per turn, when you hit a creature with an attack that deals Piercing damage, you can reroll one of the attack’s damage dice, and you must use the new roll."
+        ]
+      },
+      {
+        "name": "Enhanced Critical",
+        "text": [
+          "When you score a Critical Hit that deals Piercing damage to a creature, you can roll one additional damage die when determining the extra Piercing damage the target takes."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Poisoner": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity or Intelligence score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Potent Poison",
+        "text": [
+          "When you make a damage roll that deals Poison damage, it ignores Resistance to Poison damage."
+        ]
+      },
+      {
+        "name": "Brew Poison",
+        "text": [
+          "You gain proficiency with the Poisoner’s Kit. With 1 hour of work using such a kit and expending 50 GP worth of materials, you can create a number of poison doses equal to your Proficiency Bonus. As a Bonus Action, you can apply a poison dose to a weapon or piece of ammunition. Once applied, the poison retains its potency for 1 minute or until until you deal damage with the poisoned item, whichever is shorter. When a creature takes damage from the poisoned item, that creature must succeed on a Constitution saving throw (DC 8 plus the modifier of the ability increased by this feat and your Proficiency Bonus) or take 2d8 Poison damage and have the Poisoned condition until the end of your next turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX",
+        "INT"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity or Intelligence score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Polearm Master": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength or Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR",
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity or Strength score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Pole Strike",
+        "text": [
+          "Immediately after you take the Attack action and attack with a Quarterstaff, a Spear, or a weapon that has the Heavy and Reach properties, you can use a Bonus Action to make a melee attack with the opposite end of the weapon. The weapon deals Bludgeoning damage, and the weapon’s damage die for this attack is a d4."
+        ]
+      },
+      {
+        "name": "Reactive Strike",
+        "text": [
+          "While you’re holding a Quarterstaff, a Spear, or a weapon that has the Heavy and Reach properties, you can take a Reaction to make one melee attack against a creature that enters the reach you have with that weapon."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX",
+        "STR"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity or Strength score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Resilient": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Choose one ability in which you lack saving throw proficiency. Increase the chosen ability score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Saving Throw Proficiency",
+        "text": [
+          "You gain saving throw proficiency with the chosen ability."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Choose one ability in which you lack saving throw proficiency. Increase the chosen ability score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Ritual Caster": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+; Intelligence, Wisdom, or Charisma 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "INT",
+          "WIS",
+          "CHA"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Ritual Spells",
+        "text": [
+          "Choose a number of level 1 spells equal to your Proficiency Bonus that have the Ritual tag. You always have those spells prepared, and you can cast them with any spell slots you have. The spells’ spellcasting ability is the ability increased by this feat. Whenever your Proficiency Bonus increases thereafter, you can add an additional level 1 spell with the Ritual tag to the spells always prepared with this feature."
+        ]
+      },
+      {
+        "name": "Quick Ritual",
+        "text": [
+          "With this benefit, you can cast a Ritual spell that you have prepared using its regular casting time rather than the extended time for a Ritual. Doing so doesn’t require a spell slot. Once you cast the spell in this way, you can’t use this benefit again until you finish a Long Rest."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "spells",
+        "title": "Ritual Spells",
+        "subtitle": "Choose a number of level 1 spells equal to your Proficiency Bonus that have the Ritual tag. You always have them prepared.",
+        "type": "spells",
+        "level": 1,
+        "count_from": "proficiency_bonus",
+        "ritual": true
+      }
+    ],
+    "grants": {}
+  },
+  "Sentinel": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Strength or Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "STR",
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Guardian",
+        "text": [
+          "Immediately after a creature within 5 feet of you takes the Disengage action or hits a target other than you with an attack, you can make an Opportunity Attack against that creature."
+        ]
+      },
+      {
+        "name": "Halt",
+        "text": [
+          "When you hit a creature with an Opportunity Attack, the creature’s Speed becomes 0 for the rest of the current turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Shadow Touched": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "Your exposure to the Shadowfell’s magic grants you the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Shadow Magic",
+        "text": [
+          "Choose one level 1 spell from the Illusion or Necromancy school of magic. You always have that spell and the Invisibility spell prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can’t cast that spell in this way again until you finish a Long Rest. You can also cast these spells using spell slots you have of the appropriate level. The spells’ spellcasting ability is the ability increased by this feat."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "spell",
+        "title": "Shadow Magic",
+        "subtitle": "Choose one level 1 spell from the Illusion or Necromancy school. You always have it and Invisibility prepared, and can cast each once per Long Rest without a spell slot.",
+        "type": "spells",
+        "level": 1,
+        "count": 1,
+        "schools": [
+          "Illusion",
+          "Necromancy"
+        ]
+      }
+    ],
+    "grants": {
+      "spells": [
+        "Invisibility"
+      ]
+    }
+  },
+  "Sharpshooter": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Bypass Cover",
+        "text": [
+          "Your ranged attacks with weapons ignore Half Cover and Three-Quarters Cover."
+        ]
+      },
+      {
+        "name": "Firing in Melee",
+        "text": [
+          "Being within 5 feet of an enemy doesn’t impose Disadvantage on your attack rolls with Ranged weapons."
+        ]
+      },
+      {
+        "name": "Long Shots",
+        "text": [
+          "Attacking at long range doesn’t impose Disadvantage on your attack rolls with Ranged weapons."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Shield Master": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Shield Training",
+      "level": 4,
+      "requires": [
+        "Shield Training"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Shield Bash",
+        "text": [
+          "If you attack a creature within 5 feet of you as part of the Attack action and hit with a Melee weapon, you can immediately bash the target with your Shield if it’s equipped, forcing the target to make a Strength saving throw (DC 8 plus your Strength modifier and Proficiency Bonus). On a failed save, you either push the target 5 feet from you or cause it to have the Prone condition (your choice). You can use this benefit only once on each of your turns."
+        ]
+      },
+      {
+        "name": "Interpose Shield",
+        "text": [
+          "If you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can take a Reaction to take no damage if you succeed on the saving throw and are holding a Shield."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Skill Expert": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Skill Proficiency",
+        "text": [
+          "You gain proficiency in one skill of your choice."
+        ]
+      },
+      {
+        "name": "Expertise",
+        "text": [
+          "Choose one skill in which you have proficiency but lack Expertise. You gain Expertise with that skill."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "skill",
+        "title": "Skill Proficiency",
+        "subtitle": "You gain proficiency in one skill of your choice.",
+        "type": "dropdown",
+        "label": "Skill",
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      },
+      {
+        "key": "expertise",
+        "title": "Expertise",
+        "subtitle": "Choose one skill you are proficient in (and don't already have Expertise in). It gains Expertise. Your background's skills aren't tracked yet, so make sure it is one you are proficient in.",
+        "type": "dropdown",
+        "label": "Skill",
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      }
+    ],
+    "grants": {}
+  },
+  "Skulker": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Dexterity 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "DEX"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Blindsight",
+        "text": [
+          "You have Blindsight with a range of 10 feet."
+        ]
+      },
+      {
+        "name": "Fog of War",
+        "text": [
+          "You exploit the distractions of battle, gaining Advantage on any Dexterity (Stealth) check you make as part of the Hide action during combat."
+        ]
+      },
+      {
+        "name": "Sniper",
+        "text": [
+          "If you make an attack roll while hidden and the roll misses, making the attack roll doesn’t reveal your location."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Slasher": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Hamstring",
+        "text": [
+          "Once per turn when you hit a creature with an attack that deals Slashing damage, you can reduce the Speed of that creature by 10 feet until the start of your next turn."
+        ]
+      },
+      {
+        "name": "Enhanced Critical",
+        "text": [
+          "When you score a Critical Hit that deals Slashing damage to a creature, it has Disadvantage on attack rolls until the start of your next turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Speedy": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Dexterity or Constitution 13+",
+      "level": 4,
+      "ability": {
+        "any_of": [
+          "DEX",
+          "CON"
+        ],
+        "minimum": 13
+      }
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Dexterity or Constitution score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Speed Increase",
+        "text": [
+          "Your Speed increases by 10 feet."
+        ]
+      },
+      {
+        "name": "Dash over Difficult Terrain",
+        "text": [
+          "When you take the Dash action on your turn, Difficult Terrain doesn’t cost you extra movement for the rest of that turn."
+        ]
+      },
+      {
+        "name": "Agile Movement",
+        "text": [
+          "Opportunity Attacks have Disadvantage against you."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "DEX",
+        "CON"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Dexterity or Constitution score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Spell Sniper": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Spellcasting or Pact Magic Feature",
+      "level": 4,
+      "requires": [
+        "Spellcasting or Pact Magic Feature"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Bypass Cover",
+        "text": [
+          "Your attack rolls for spells ignore Half Cover and Three-Quarters Cover."
+        ]
+      },
+      {
+        "name": "Casting in Melee",
+        "text": [
+          "Being within 5 feet of an enemy doesn’t impose Disadvantage on your attack rolls with spells."
+        ]
+      },
+      {
+        "name": "Increased Range",
+        "text": [
+          "When you cast a spell that has a range of at least 10 feet and requires you to make an attack roll, you can increase the spell’s range by 60 feet."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Telekinetic": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Minor Telekinesis",
+        "text": [
+          "You learn the Mage Hand spell. You can cast it without Verbal or Somatic components, you can make the spectral hand Invisible, and its range and the distance it can be away from you both increase by 30 feet when you cast it. The spell’s spellcasting ability is the ability increased by this feat."
+        ]
+      },
+      {
+        "name": "Telekinetic Shove",
+        "text": [
+          "As a Bonus Action, you can telekinetically shove one creature you can see within 30 feet of yourself. When you do so, the target must succeed on a Strength saving throw (DC 8 plus the ability modifier of the score increased by this feat and your Proficiency Bonus) or be moved 5 feet toward or away from you."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {
+      "cantrips": [
+        "Mage Hand"
+      ]
+    }
+  },
+  "Telepathic": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Telepathic Utterance",
+        "text": [
+          "You can speak telepathically to any creature you can see within 60 feet of yourself. Your telepathic utterances are in a language you know, and the creature understands you only if it knows that language. Your communication doesn’t give the creature the ability to respond to you telepathically."
+        ]
+      },
+      {
+        "name": "Detect Thoughts",
+        "text": [
+          "You always have the Detect Thoughts spell prepared. You can cast it without a spell slot or spell components, and you must finish a Long Rest before you can cast it in this way again. You can also cast it using spell slots you have of the appropriate level. Your spellcasting ability for the spell is the ability increased by this feat."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {
+      "spells": [
+        "Detect Thoughts"
+      ]
+    }
+  },
+  "War Caster": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+, Spellcasting or Pact Magic Feature",
+      "level": 4,
+      "requires": [
+        "Spellcasting or Pact Magic Feature"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Concentration",
+        "text": [
+          "You have Advantage on Constitution saving throws that you make to maintain Concentration."
+        ]
+      },
+      {
+        "name": "Reactive Spell",
+        "text": [
+          "When a creature provokes an Opportunity Attack from you by leaving your reach, you can take a Reaction to cast a spell at the creature rather than making an Opportunity Attack. The spell must have a casting time of one action and must target only that creature."
+        ]
+      },
+      {
+        "name": "Somatic Components",
+        "text": [
+          "You can perform the Somatic components of spells even when you have weapons or a Shield in one or both hands."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Weapon Master": {
+    "category": "General",
+    "prerequisite": {
+      "text": "Level 4+",
+      "level": 4
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+        ]
+      },
+      {
+        "name": "Mastery Property",
+        "text": [
+          "Your training with weapons allows you to use the mastery property of one kind of Simple or Martial weapon of your choice, provided you have proficiency with it. Whenever you finish a Long Rest, you can change the kind of weapon to another eligible kind."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 20,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "weapon",
+        "title": "Mastery Property",
+        "subtitle": "Name one kind of Simple or Martial weapon you're proficient with (for example Longsword). You can change it after each Long Rest.",
+        "type": "text",
+        "label": "Weapon kind"
+      }
+    ],
+    "grants": {}
+  },
+  "Archery": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "You gain a +2 bonus to attack rolls you make with Ranged weapons."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Blind Fighting": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "You have Blindsight with a range of 10 feet."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Defense": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "While you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Dueling": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When you’re holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Great Weapon Fighting": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versatile property to gain this benefit."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Interception": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When a creature you can see hits another creature within 5 feet of you with an attack roll, you can take a Reaction to reduce the damage dealt to the target by 1d10 plus your Proficiency Bonus. You must be holding a Shield or a Simple or Martial weapon to use this Reaction."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Protection": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When a creature you can see attacks a target other than you that is within 5 feet of you, you can take a Reaction to interpose your Shield if you’re holding one. You impose Disadvantage on the triggering attack roll and all other attack rolls against the target until the start of your next turn if you remain within 5 feet of the target."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Thrown Weapon Fighting": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When you hit with a ranged attack roll using a weapon that has the Thrown property, you gain a +2 bonus to the damage roll."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Two-Weapon Fighting": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When you make an extra attack as a result of using a weapon that has the Light property, you can add your ability modifier to the damage of that attack if you aren’t already adding it to the damage."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Unarmed Fighting": {
+    "category": "Fighting Style",
+    "prerequisite": {
+      "text": "Fighting Style Feature",
+      "requires": [
+        "Fighting Style Feature"
+      ]
+    },
+    "description": [
+      "When you hit with your Unarmed Strike and deal damage, you can deal Bludgeoning damage equal to 1d6 plus your Strength modifier instead of the normal damage of an Unarmed Strike. If you aren’t holding any weapons or a Shield when you make the attack roll, the d6 becomes a d8.",
+      "At the start of each of your turns, you can deal 1d4 Bludgeoning damage to one creature Grappled by you."
+    ],
+    "benefits": [],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": null,
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Combat Prowess": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Peerless Aim",
+        "text": [
+          "When you miss with an attack roll, you can hit instead. Once you use this benefit, you can’t use it again until the start of your next turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Dimensional Travel": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Blink Steps",
+        "text": [
+          "Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Energy Resistance": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Energy Resistances",
+        "text": [
+          "You gain Resistance to two of the following damage types of your choice: Acid, Cold, Fire, Lightning, Necrotic, Poison, Psychic, Radiant, or Thunder. Whenever you finish a Long Rest, you can change your choices."
+        ]
+      },
+      {
+        "name": "Energy Redirection",
+        "text": [
+          "When you take damage of one of the types chosen for the Energy Resistances benefit, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn’t behind Total Cover. If you do so, that creature must succeed on a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus) or take damage equal to 2d12 plus your Constitution modifier."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "resistances",
+        "title": "Energy Resistances",
+        "subtitle": "Choose two damage types you gain Resistance to. You can change them after a Long Rest.",
+        "type": "multi",
+        "options": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Necrotic",
+          "Poison",
+          "Psychic",
+          "Radiant",
+          "Thunder"
+        ],
+        "count": 2
+      }
+    ],
+    "grants": {}
+  },
+  "Boon of Fate": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Improve Fate",
+        "text": [
+          "When you or another creature within 60 feet of you succeeds on or fails a D20 Test, you can roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll. Once you use this benefit, you can’t use it again until you roll Initiative or finish a Short or Long Rest."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Fortitude": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Fortified Health",
+        "text": [
+          "Your Hit Point maximum increases by 40. In addition, whenever you regain Hit Points, you can regain additional Hit Points equal to your Constitution modifier. Once you’ve regained these additional Hit Points, you can’t do so again until the start of your next turn."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Irresistible Offense": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Strength or Dexterity score by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Overcome Defenses",
+        "text": [
+          "The Bludgeoning, Piercing, and Slashing damage you deal always ignores Resistance."
+        ]
+      },
+      {
+        "name": "Overwhelming Strike",
+        "text": [
+          "When you roll a 20 on the d20 for an attack roll, you can deal extra damage to the target equal to the ability score increased by this feat. The extra damage’s type is the same as the attack’s type."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase your Strength or Dexterity score by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Recovery": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Last Stand",
+        "text": [
+          "When you would be reduced to 0 Hit Points, you can drop to 1 Hit Point instead and regain a number of Hit Points equal to half your Hit Point maximum. Once you use this benefit, you can’t use it again until you finish a Long Rest."
+        ]
+      },
+      {
+        "name": "Recover Vitality",
+        "text": [
+          "You have a pool of ten d10s. As a Bonus Action, you can expend dice from the pool, roll those dice, and regain a number of Hit Points equal to the roll’s total. You regain all the expended dice when you finish a Long Rest."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Skill": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "All-Around Adept",
+        "text": [
+          "You gain proficiency in all skills."
+        ]
+      },
+      {
+        "name": "Expertise",
+        "text": [
+          "Choose one skill in which you lack Expertise. You gain Expertise in that skill."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [
+      {
+        "key": "expertise",
+        "title": "Expertise",
+        "subtitle": "Choose one skill you lack Expertise in. You gain Expertise in it.",
+        "type": "dropdown",
+        "label": "Skill",
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      }
+    ],
+    "grants": {}
+  },
+  "Boon of Speed": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Escape Artist",
+        "text": [
+          "As a Bonus Action, you can take the Disengage action, which also ends the Grappled condition on you."
+        ]
+      },
+      {
+        "name": "Quickness",
+        "text": [
+          "Your Speed increases by 30 feet."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Spell Recall": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+, Spellcasting Feature",
+      "level": 19,
+      "requires": [
+        "Spellcasting Feature"
+      ]
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Free Casting",
+        "text": [
+          "Whenever you cast a spell with a level 1–4 spell slot, roll 1d4. If the number you roll is the same as the slot’s level, the slot isn’t expended."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of the Night Spirit": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Merge with Shadows",
+        "text": [
+          "While within Dim Light or Darkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction."
+        ]
+      },
+      {
+        "name": "Shadowy Form",
+        "text": [
+          "While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  },
+  "Boon of Truesight": {
+    "category": "Epic Boon",
+    "prerequisite": {
+      "text": "Level 19+",
+      "level": 19
+    },
+    "description": [
+      "You gain the following benefits."
+    ],
+    "benefits": [
+      {
+        "name": "Ability Score Increase",
+        "text": [
+          "Increase one ability score of your choice by 1, to a maximum of 30."
+        ]
+      },
+      {
+        "name": "Truesight",
+        "text": [
+          "You have Truesight with a range of 60 feet."
+        ]
+      }
+    ],
+    "repeatable": null,
+    "tables": [],
+    "ability_increase": {
+      "options": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1,
+      "maximum": 30,
+      "text": "Increase one ability score of your choice by 1, to a maximum of 30."
+    },
+    "repeatable_flag": false,
+    "choices": [],
+    "grants": {}
+  }
+}
